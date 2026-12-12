@@ -1,0 +1,5 @@
+id,text,label
+EXAMPLE-1,"REPLACE ME: paste a real scam message here (e.g. from a ScamShield alert or a family WhatsApp group)",scam
+EXAMPLE-2,"REPLACE ME: paste another real scam message here",scam
+EXAMPLE-3,"REPLACE ME: paste a real legitimate message here (e.g. a bank OTP or delivery update from your own phone)",legit
+EXAMPLE-4,"REPLACE ME: paste another real legitimate message here",legit
